@@ -37,18 +37,41 @@ void count_down() {
     (void)acc;
 }
 
+void sort_small() {
+    int values[4] = {9, 3, 7, 1};
+    for (int i = 0; i < 4; ++i) {
+        for (int j = i + 1; j < 4; ++j) {
+            if (values[j] < values[i]) {
+                int t = values[i];
+                values[i] = values[j];
+                values[j] = t;
+            }
+        }
+    }
+    (void)values[0];
+}
+
+void swap_values() {
+    int a = 5, b = 11;
+    int tmp = a;
+    a = b;
+    b = tmp;
+    (void)a;
+    (void)b;
+}
+
 extern "C" int gentle_crescent();
-extern "C" void silver_haven();
-extern "C" void still_cove();
-extern "C" void swift_boulder();
+extern "C" void brisk_canyon();
+extern "C" void vivid_lantern();
 
 int main() {
     alternate_sum();
     reverse_digits();
     fibonacci_sum();
     count_down();
-    silver_haven();
-    still_cove();
-    swift_boulder();
+    sort_small();
+    swap_values();
+    brisk_canyon();
+    vivid_lantern();
     return gentle_crescent();
 }
